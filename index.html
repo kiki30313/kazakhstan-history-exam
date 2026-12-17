@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="kk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="description" content="Қазақстан тарихы мемлекеттік емтиханына арналған құрылымды жауаптар мен оқу материалдары.">
+  <title>Тарих | Қазақстан тарихы емтиханына дайындық</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Басты бет">
+      <span class="brand-mark">Т</span>
+      <span>Тарих<span class="brand-dot">.</span></span>
+    </a>
+    <nav aria-label="Негізгі навигация">
+      <a href="#answers">Жауаптар</a>
+      <a href="#about">Нұсқаулық</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> HUM 1371 · ЕМТИХАНҒА ДАЙЫНДЫҚ</p>
+        <h1>Қазақстан тарихын<br><em>түсініп оқыңыз.</em></h1>
+        <p class="hero-text">Емтихан сұрақтарына арналған жинақы әрі мазмұнды жауаптар. Тақырыпты іздеңіз, негізгі даталарды қайталаңыз, өз сөзіңізбен қорытынды жасаңыз.</p>
+        <a class="hero-link" href="#answers">Жауаптарды қарау <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="ring ring-one"></div>
+        <div class="ring ring-two"></div>
+        <div class="step step-one"></div>
+        <div class="step step-two"></div>
+        <div class="step step-three"></div>
+        <div class="art-caption">ТАРИХ<br>·<br>ТАНЫМ</div>
+      </div>
+      <div class="hero-foot"><span>ЕМТИХАН · ЖАУАП ЖИНАҒЫ</span><span>Қазақстан тарихы</span></div>
+    </section>
+
+    <section class="study-strip" aria-label="Оқу тәсілі">
+      <div><span class="strip-number">01</span><p><strong>Контекст</strong><br>Оқиғаның себебі мен алғышартын түсініңіз.</p></div>
+      <div><span class="strip-number">02</span><p><strong>Дәлел</strong><br>Нақты даталар мен мысалдарды қолданыңыз.</p></div>
+      <div><span class="strip-number">03</span><p><strong>Тұжырым</strong><br>Нәтижесі мен тарихи маңызын бағалаңыз.</p></div>
+    </section>
+
+    <section class="answers-section" id="answers">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> ОҚУ ЖИНАҒЫ</p>
+          <h2>Тақырыптық жауаптар</h2>
+        </div>
+        <p class="section-note">Қайталанатын сұрақтар ортақ тақырыпқа біріктірілді.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-wrap">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <span class="sr-only">Сұрақ немесе тақырып бойынша іздеу</span>
+          <input id="search" type="search" placeholder="Тақырыпты, датаны немесе тұлғаны іздеу…" autocomplete="off">
+          <kbd>⌘ K</kbd>
+        </label>
+        <div class="filters" id="filters" aria-label="Тарих кезеңі"></div>
+      </div>
+      <details class="question-bank" id="question-bank">
+        <summary>
+          <span>PDF-тегі барлық 207 сұрақ</span>
+          <span class="question-total" id="question-total">207 нөмірленген · 3 қосымша</span>
+        </summary>
+        <p class="question-bank-note">Сұрақты таңдасаңыз, соған сәйкес тақырыптық жауап ашылады. Іздеу жолағы сұрақтардың толық мәтінін де қарайды.</p>
+        <div class="question-list" id="question-list"></div>
+      </details>
+      <p class="result-count" id="result-count" aria-live="polite"></p>
+      <div class="topic-grid" id="topic-grid"></div>
+      <div class="empty-state" id="empty-state" hidden>
+        <span>⌕</span>
+        <h3>Сәйкес тақырып табылмады</h3>
+        <p>Іздеу сөзін өзгертіп көріңіз.</p>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-mark">!</div>
+      <div>
+        <p class="eyebrow"><span class="eyebrow-line"></span> ҚАЛАЙ ПАЙДАЛАНУ КЕРЕК</p>
+        <h2>Жауапты дайын мәтін емес,<br>ой қаңқасы ретінде қолданыңыз.</h2>
+        <p>Берілген жауаптар емтихандағы тақырыптарды қамтитын оқу конспектілері. Емтиханға дейін даталарды дәріс пен оқулық бойынша нақтылап, әр жауапты өз сөзіңізбен толықтырыңыз. PDF-тегі мағынасы жақын және қайталанған сұрақтар бір тақырыпқа біріктірілген.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#"><span class="brand-mark">Т</span><span>Тарих<span class="brand-dot">.</span></span></a>
+    <span>Қазақстан тарихы · Емтиханға дайындық</span>
+    <a href="#answers">Жоғарыға ↑</a>
+  </footer>
+
+  <dialog id="answer-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top">
+      <span class="dialog-period" id="dialog-period"></span>
+      <button class="close-button" id="close-dialog" aria-label="Жабу">×</button>
+    </div>
+    <h2 id="dialog-title"></h2>
+    <div class="dialog-questions" id="dialog-questions"></div>
+    <div class="answer-content" id="answer-content"></div>
+    <div class="answer-tip"><strong>Емтиханда:</strong> мәселені себеп → барыс → нәтиже → тарихи баға ретімен жүйелеңіз.</div>
+  </dialog>
+</body>
+</html>
